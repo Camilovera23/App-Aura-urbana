@@ -1,0 +1,21 @@
+# Aura Urbana - .gitignore
+
+# Archivos de configuración con credenciales locales (opcional si se separa)
+# config/db.local.php
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno / IDE
+.env
+.vscode/
+.idea/
+*.log
+
+# Archivos temporales de XAMPP
+*.tmp
